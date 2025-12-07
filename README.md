@@ -48,3 +48,128 @@ You must replace https://yourdomain.com with your actual domain when you deploy.
 >
   {globalIndex}
 </Link>
+
+✅ PROJECT OVERVIEW — “Modern News Platform (Full-Stack Web App)”
+
+This project is a full-stack, database-driven news publishing platform built with Next.js (App Router), Prisma, TailwindCSS, and SQLite/Postgres.
+It provides a clean, fast, and mobile-responsive interface for reading, managing, and distributing articles across multiple categories such as News, Tech, Lifestyle, Opinion, and Sports.
+
+The system includes a full admin dashboard with password-protected access, article creation tools, instant publishing, deletion, uploads, and live pagination.
+Readers get a modern UI with:
+
+A featured article hero
+
+A trending section
+
+Category chips
+
+Paginated grids
+
+Related articles
+
+SEO-friendly URL slugs
+
+Dynamic article pages with reading-time calculation
+
+Navigation between previous/next articles
+
+A mini pagination bar inside the article
+
+Auto-scroll-to-top behavior
+
+Sticky navigation on long pages
+
+Clean typography and consistent spacing
+
+Share buttons for social media
+
+Technically, the website is optimized for:
+
+SSR/ISR rendering for performance
+
+SEO and sharing metadata
+
+Secure session-based admin authentication
+
+Scalable schema with Prisma ORM
+
+Custom dynamic routing (/article/[id-slug])
+
+File upload handling for article images
+
+It is lightweight, maintainable, and suitable for deployment on Vercel or any Node.js host.
+
+🚀 PRIMARY FEATURES (CURRENT)
+📌 Reader Features
+
+Homepage with featured, trending, and latest articles
+
+Infinite categories (News / Tech / Lifestyle / Opinion / Sports)
+
+Category filtering
+
+Pagination & page-number navigation
+
+Article page with:
+
+Hero image
+
+Summary
+
+Estimated reading time
+
+Share buttons
+
+Related articles
+
+Previous/Next navigation bar
+
+Jump-to-page navigation inside article
+
+Mobile-friendly layout
+
+Clean typography (prose class)
+
+Scroll-to-top button
+
+📌 Admin Features
+
+Secure admin login with session cookies
+
+Brute-force protection
+
+Session-expiration handling
+
+Create article (title, summary, content, category, image upload)
+
+Delete article
+
+Live article list in admin panel
+
+Admin-only analytics (visits, page views — basic placeholder; expand later)
+
+📌 Technical Features
+
+Next.js App Router + server components
+
+Prisma ORM with SQLite or Postgres
+
+TailwindCSS with custom theme
+
+Clean URL slugging (/article/ID-title-slug)
+
+Automatic reading time estimation
+
+Multi-device fast SSR
+
+Strict TypeScript
+
+Middleware-protected admin routes
+
+Dynamic sitemap & robots.txt
+
+Images served from /public/uploads/
+
+Secure cookie-based session auth
+
+Configurable via .env
